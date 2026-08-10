@@ -22,7 +22,7 @@
   },
   "dependencies": {
     "dotenv": "^17.2.1",
-    "envio": "3.2.1",
+    "envio": "3.6.1",
     "viem": "^2.33.3"
   },
   "engines": {
