@@ -8,7 +8,7 @@ import { ZERO_BD, MULTICALL_ERC20 } from "./utils/constants";
 // Reference: orderbook-subgraph/src/orderbookFactory.ts
 indexer.contractRegister(
   { contract: "OrderbookFactory", event: "OrderbookCreated" },
-  ({ event, context }) => {
+  async ({ event, context }) => {
   context.chain.OrderBook.add(event.params.orderbook);
 }
 );

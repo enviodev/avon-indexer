@@ -81,7 +81,7 @@ indexer.onEvent(
   async ({ event, context }) => {
   const entity: Liquidate = {
     id: `${event.chainId}_${event.transaction.hash}_${event.logIndex}`,
-    pool_id: event.srcAddress,
+    Pool_id: event.srcAddress,
     caller: event.params.caller,
     borrower: event.params.borrower,
     repaidAssets: event.params.repaidAssets,

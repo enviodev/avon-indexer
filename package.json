@@ -22,11 +22,11 @@
   },
   "dependencies": {
     "dotenv": "^17.2.1",
-    "envio": "3.6.1",
+    "envio": "3.20.0",
     "viem": "^2.33.3"
   },
   "engines": {
-    "node": ">=22.0.0"
+    "node": ">=22.15.0"
   },
   "type": "module"
 }

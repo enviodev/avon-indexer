@@ -8,7 +8,7 @@ import { ONE_BI, ZERO_BI, ZERO_BD, ONE_BD } from "./utils/constants";
 // Reference: orderbook-subgraph/src/vaultFactory.ts
 indexer.contractRegister(
   { contract: "VaultFactory", event: "VaultCreated" },
-  ({ event, context }) => {
+  async ({ event, context }) => {
   context.chain.Vault.add(event.params.vault);
 }
 );

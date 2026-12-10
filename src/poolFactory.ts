@@ -6,7 +6,7 @@ import { indexer } from "envio";
 // Reference: orderbook-subgraph/src/poolFactory.ts
 indexer.contractRegister(
   { contract: "PoolFactory", event: "PoolCreated" },
-  ({ event, context }) => {
+  async ({ event, context }) => {
   context.chain.Pool.add(event.params.pool);
 }
 );
